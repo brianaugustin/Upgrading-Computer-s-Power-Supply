@@ -1,41 +1,14 @@
 # Upgrading-Computer-s-Power-Supply
 Replaced existing PSU with an EVGA 1000W unit to support high-end components. Managed modular cabling and internal airflow within a multi-fan RGB chassis for improved power stability.
 
+<img width="384" height="682" alt="IMAGE1" src="https://github.com/user-attachments/assets/ffe9ea9d-ddc5-4ba6-a3b8-88c7e9cc0c49" />
+<img width="384" height="682" alt="IMAGE2" src="https://github.com/user-attachments/assets/53f135ac-fedf-48f7-93ca-080c52448af0" />
+<img width="384" height="682" alt="IMAGE3" src="https://github.com/user-attachments/assets/cb7a4612-b05e-408e-a7c6-a9f643661037" />
+<img width="384" height="682" alt="IMAGE4" src="https://github.com/user-attachments/assets/1638e14a-df33-4df2-9932-69c3cb330483" />
+<img width="384" height="682" alt="IMAGE5" src="https://github.com/user-attachments/assets/d616cb64-e7fc-464e-a655-bd748a4edd04" />
 
-### **PC Build Progress Gallery**
+<img width="384" height="682" alt="IMAGE6" src="https://github.com/user-attachments/assets/ad53b7d6-e660-430b-a76f-5c20003a7864" />
+<img width="384" height="682" alt="IMAGE7" src="https://github.com/user-attachments/assets/4ca8a8fb-4445-492f-a114-3f58eaea0fc3" />
+<img width="384" height="682" alt="IMAGE9" src="https://github.com/user-attachments/assets/422bea81-0f27-45a3-b668-46f0f4d23f6a" />
+<img width="384" height="682" alt="IMAGE8" src="https://github.com/user-attachments/assets/09593d5e-0006-45c5-9e93-693523facc6a" />
 
-**Image 1: Interior view with CPU cooler and GPU installed**
-
-<img width="384" height="682" src="https://github.com/user-attachments/assets/073ee95a-5b25-4569-a172-593eee82c92c" />`
-
-**Image 2: Rear view of the case showing I/O and cabling**
-
-<img width="384" height="682" src="https://github.com/user-attachments/assets/72192cb8-8f6a-4951-89f6-abc2261267fd" />`
-
-**Image 3: Angled internal view of the motherboard and fans**
-
-<img width="384" height="682" src="https://github.com/user-attachments/assets/39115a69-6158-46f3-8e93-a30587897322" />`
-
-**Image 4: Power supply and modular cables on the floor**
-
-<img width="384" height="682" src="https://github.com/user-attachments/assets/47ffb8cc-52bd-4970-82a8-dc7548821214" />`
-
-**Image 5: Unboxed components and tools**
-
-<img width="384" height="682" src="https://github.com/user-attachments/assets/e7283ae1-b949-48ad-863c-caad7bf4aa16" />`
-
-**Image 6: Overhead view of the workspace and case**
-
-<img width="384" height="682" src="https://github.com/user-attachments/assets/f9033e08-0523-4146-b8d7-c124b105ddef" />`
-
-**Image 7: Wide shot of the case interior and rear fan**
-
-<img width="384" height="682" src="https://github.com/user-attachments/assets/04ca9871-2b0b-44a2-ac6f-1d470b2b457c" />`
-
-**Image 8: Close-up of RGB RAM and lighting**
-
-<img width="384" height="682" src="https://github.com/user-attachments/assets/b583a945-b1a4-4c83-b102-ad0934104517" />`
-
-**Image 9: Front panel RGB fans illuminated**
-
-<img width="384" height="682" src="https://github.com/user-attachments/assets/05a99204-a72e-416a-bb03-855de762ddfa" />`
